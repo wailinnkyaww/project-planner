@@ -1,0 +1,28 @@
+{
+    "projects": [
+        {
+            "id": 1,
+            "name": "Project Alpha",
+            "description": "This is the first project.",
+            "status": "In Progress"
+        },
+        {
+            "id": 2,
+            "name": "Project Beta",
+            "description": "This is the second project.",
+            "status": "Completed"
+        },
+        {
+            "id": 3,
+            "name": "Project Gamma",
+            "description": "This is the third project.",
+            "status": "On Hold"
+        },
+        {
+            "id": 4,
+            "name": "Project Delta",
+            "description": "This is the fourth project.",
+            "status": "Not Started"
+        }
+    ]
+}
