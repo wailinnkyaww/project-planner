@@ -1,28 +1,47 @@
 {
-    "projects": [
-        {
-            "id": 1,
-            "name": "Project Alpha",
-            "description": "This is the first project.",
-            "status": "In Progress"
-        },
-        {
-            "id": 2,
-            "name": "Project Beta",
-            "description": "This is the second project.",
-            "status": "Completed"
-        },
-        {
-            "id": 3,
-            "name": "Project Gamma",
-            "description": "This is the third project.",
-            "status": "On Hold"
-        },
-        {
-            "id": 4,
-            "name": "Project Delta",
-            "description": "This is the fourth project.",
-            "status": "Not Started"
-        }
-    ]
+  "projects": [
+    {
+      "id": "1",
+      "name": "Project Alpha",
+      "description": "This is the first project.",
+      "completed": true,
+      "status": "In Progress"
+    },
+    {
+      "id": "2",
+      "name": "Project Beta",
+      "description": "This is the second project.",
+      "completed": false,
+      "status": "Completed"
+    },
+    {
+      "id": "3",
+      "name": "Project Gamma",
+      "description": "This is the third project.",
+      "completed": false,
+      "status": "On Hold"
+    },
+    {
+      "name": "ddaf",
+      "description": "adf",
+      "completed": true,
+      "status": "In Progress",
+      "id": "eaIn6kQbvuQ"
+    },
+    {
+      "name": "adfa",
+      "description": "weqrwr",
+      "completed": true,
+      "status": "In Progress",
+      "id": "N5yEhIUwgyk"
+    },
+    {
+      "name": "cz",
+      "description": "ZC",
+      "completed": false,
+      "status": "In Progress",
+      "id": "RKH7GiUovAA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
